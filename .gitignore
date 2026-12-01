@@ -1,0 +1,14 @@
+
+# Ignore virtual environments
+churn_env/
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore large datasets
+data/Synthetic-Telco-Churn.csv
+
+# Ignore model binaries (we can regenerate them)
+models/pytorch_nn.pth
+models/pytorch_nn_inference.pkl
